@@ -1,5 +1,5 @@
 ### Node.js
-[Node.js Home](https://github.com/MrKwon/node.js/wiki/Node.js-Home)
+[Node.js Studylog](https://github.com/MrKwon/node.js/wiki/Node.js-Studylog)
 
 ### Vue.js
-[Vue.js Home](https://github.com/MrKwon/node.js/wiki/Vue.js-Home)
+[Vue.js Studylog](https://github.com/MrKwon/node.js/wiki/Vue.js-Studylog)
