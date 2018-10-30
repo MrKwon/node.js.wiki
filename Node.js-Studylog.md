@@ -35,5 +35,20 @@ Chap07. MySql<br>
 예전에 GitHub을 그냥 뭐지?하는 탐험용으로 사용했을 땐 노잼이었지만, 나름대로 GitHub Desktop으로 얼추 사용법도 터득하고,<br>
 뭔가 채워갈 내용이 생기니까 재미가 있다.<br>
 <br>
-CEOS의 팀 프로젝트인 '띱 서비스'도 기획자 2명, 디자이너 1명 과 함께 GitHub에서 협업할 계획이다.<br>
-코드는 내가 다 짜지만 명색이 IT 창업 동아리인데 기획자, 디자이너도 GitHub을 사용해 본다는 것이 얼마나 가치있는 일이겠는가! <br>
+CEOS의 팀 프로젝트인 '띱 서비스'도 기획자 2명, 디자이너 1명 과 함께 GitHub에서 협업할 계획(물론 아직 나만의 계획임)이다.<br>
+코드는 내가 다 짜야하겠지만 명색이 IT 창업 동아리인데 기획자, 디자이너도 GitHub을 사용해 본다는 것이 얼마나 가치있는 일이겠는가! <br>
+
+#### 2018-10-31 00:12
+sequelize module을 사용하는데 ubuntu 환경에서 책보면서 코드 타이핑해서 했을 때는 잘 되던게<br>
+지금 window에서 복습하면서 새로 코드를 타이핑해서 하고 있는데,<br>
+config.json 을 sequelize 모듈이 읽어오는데 계속 문제가 생기는 것 같다.<br>
+<br>
+처음엔, password property가 없다는 SequelizeConnectionError가 나오길래 로컬서버니까<br>
+그냥 mysql의 root 비밀번호를 null 로 없애버렸더니 <br>
+이제는 
+```
+Unhandled rejection SequelizeConnectionError: Unknown database 'database_production'
+```
+라는 에러가 뜨기 시작했다.<br>
+이건 추측하건데 config.json 을 불러오는데 문제가 생긴거라고 밖에 안보이는데,,,,<br>
+방금 생각난 것데 package.json 의 dependencies를 책과 일치시켜서 한번 시도해 봐야겠다.<br>
