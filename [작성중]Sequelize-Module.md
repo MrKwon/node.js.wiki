@@ -4,7 +4,7 @@
 
 # 이 문서의 구성
 
-1. [Sequelize란](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#sequelize%Sequelize란)
+1. [Sequelize란](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#sequelize%sequelize란)
 2. [사용을 위해 사용한 패키지](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#sequelize%사용을-위해-사용한-패키지)
 3. [./models/index.js](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#modelsindexjs)
 4. [./models 디렉터리 내용](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#models-디렉터리-내용)
