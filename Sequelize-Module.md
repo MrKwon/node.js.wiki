@@ -2,7 +2,18 @@
 
 [Sequelize 공식 Docs](http://expressjs.com/ko/4x/api.html#express)
 
-## Sequelize 란
+# 이 문서의 구성
+
+1. [Sequelize란]()
+2. [사용을 위해 사용한 패키지]()
+3. [./models/index.js]()
+4. [./models 디렉터리 내용]()
+5. [MySQL을 app.js에 연결하기]()
+6. [Sequelize로 모델 정의]()
+7. [Sequelize로 관계 정의]()
+8. [Sequelize 쿼리]()
+
+## Sequelize란
 * MySQL 작업을 쉽게 할 수 있도록 도와주는 라이브러리
 * ORM(Object-Relational Mapping) - 자바스크립트 객체와 데이터베이스의 Relation(Table)을 매핑해주는 도구
 * MariaDB, PostgreSQL, SQLite, MSSQL 등 SQL 문법을 사용하는 데이터베이스와도 같이 사용할 수 있음
