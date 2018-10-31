@@ -103,7 +103,7 @@ models 디렉터리에는 MySQL의 Table과 대응되는 Sequelize의 Model들�
 ```
 module.exports = (sequelize, DataTypes) => {
   return sequelize.define('table_name' , {
-    // column 들의 속성 프로퍼티
+    // column 들의 프로퍼티
     // property.key - 테이블 옵션명 / property.value - 테이블 옵션 설정값
   },
   {
@@ -111,6 +111,38 @@ module.exports = (sequelize, DataTypes) => {
   });
 };
 ```
+
+define 메서드는 다음과 같다.
+
+```
+sequelize.define([table_name], { column 정의 }, { 테이블 옵션 });<br>
+```
+
+1. 첫번째 param은 테이블 명이다.
+
+* 기본적으로 ``table_name + 's'`` 로 테이블 명이 설정된다.
+
+2. 두번째 param은 테이블 column에 대한 정의이다.
+
+| MySQL 속성 | Sequelize 속성명 | Sequelize 속성값 | 내용 |
+|---|---|---|---|
+|``id``| | | Sequelize는 알아서 id를 기본 키로 연결, 따로 설정할 필요 없음 |
+|       |``type``|``DataTypes.``| 자료형 설정 |
+|``VARCHAR``|        |``STRING``| 스트링 |
+|``INT``|        |``INTEGER``| 정수형 |
+|``TINYINT``|        |``BOOLEAN``| 블리언 |
+|``DATETIME``|        |``DATE``| 시간 |
+|``UNSIGNED``|        |``.USIGNED``| INT 옵션 |
+|``ZEROFILL``|        |``.ZEROFILL``| INT 옵션 |
+| | | |
+| ``NOT NULL``|``allowNull``| ``true`` / ``false`` | null 허용 여부 |
+| ``UNIQUE``|``unique``| ``true`` / ``false`` | row 중복 허용 여부 |
+| ``DEFAULT``|``defaultValue``| \[넣을 값\] | 기본값 설정 |
+
+3. 세번째 param은 테이블 옵션이다.
+
+| Sequelize 옵션명 | 속성 값 | 특징 |
+|---|---|---|
 
 ## MySQL을 app.js에 연결하기
 
