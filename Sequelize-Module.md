@@ -88,7 +88,8 @@ const sequelize = new Sequelize(config.database, config.username, config.passwor
 
 db.sequelize = sequelize;
 db.Sequelize = Sequelize;
-// 이 두 문장을 실행하고 나면 db 객체는 다음과 같이 property에 seqeulize와 Sequelize 두 property가 추가된다. (ES2015+)
+// 이 두 문장을 실행하고 나면 db 객체는 다음과 같이
+// property에 seqeulize와 Sequelize 두 property가 추가된다. (ES2015+)
 // db = {
 //   seqeulize,
 //   Seqeulize,
@@ -98,6 +99,18 @@ module.exports = db;
 ```
 
 ## ./models 디렉터리 내용
+models 디렉터리에는 MySQL의 Table과 대응되는 Sequelize의 Model들을 정의해야 한다.<br>
+```
+module.exports = (sequelize, DataTypes) => {
+  return sequelize.define('table_name' , {
+    // column 들의 속성 프로퍼티
+    // property.key - 테이블 옵션명 / property.value - 테이블 옵션 설정값
+  },
+  {
+    // 기타 테이블 옵션
+  });
+};
+```
 
 ## MySQL을 app.js에 연결하기
 
