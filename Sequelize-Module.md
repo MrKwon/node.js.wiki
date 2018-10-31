@@ -9,9 +9,9 @@
 3. [./models/index.js](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#modelsindexjs)
 4. [./models 디렉터리 내용](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#models-디렉터리-내용)
 5. [MySQL을 app.js에 연결하기](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#mysql을-appjs에-연결하기)
-6. [Sequelize로 모델 정의](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#seqeulize로-모델-정의)
-7. [Sequelize로 관계 정의](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#seqeulize로-관계-정의)
-8. [Sequelize 쿼리](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#seqeulize-쿼리)
+6. [Sequelize로 모델 정의](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#sequelize로-모델-정의)
+7. [Sequelize로 관계 정의](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#sequelize로-관계-정의)
+8. [Sequelize 쿼리](https://github.com/MrKwon/node.js/wiki/Sequelize-Module#sequelize-쿼리)
 
 ## Sequelize란
 * MySQL 작업을 쉽게 할 수 있도록 도와주는 라이브러리
