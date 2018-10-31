@@ -37,6 +37,7 @@ db.[collection_name].update({ /* 수정할 document 지정 */}, { $set/* 어떤 
 4. Delete
 ```
 db.[collection_name].remove({ /* 수정할 document 지정 */ });
+```
 
 ## Mongoose란
 * ODM(Object Document Mapping) - MongoDB는 Relation을 사용하지 않기 때문에 [Sequelize와 다르다].(https://github.com/MrKwon/node.js/wiki/Sequelize-Module#sequelize란), 자바스크립트와 Document(MySQL의 Relation격)을 매핑해주는 도구
