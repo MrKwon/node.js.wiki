@@ -24,7 +24,11 @@
 * ``mysql2`` - [npm정보](https://www.npmjs.com/package/mysql2)
 * ``sequelize-cli`` - [npm정보](https://www.npmjs.com/package/sequelize-cli)
 
-위의 패키지들을 설치하면 express-generator 기본 구조에 config, models, migrations, seeders 폴더가 생성된다.
+위의 패키지들을 설치하고 해당 디렉터리로 이동하여
+```
+$ sequelize init
+```
+을 실행하면 express-generator 기본 구조에 config, models, migrations, seeders 폴더가 생성된다.
 
 ## ./models/index.js
 * ./models/index.js 는 ``var name = require(__dirname + '/models)`` 만으로도 연결이 가능하다. models 디렉토리에 연결하면 자동으로 index.js에 연결된다.
